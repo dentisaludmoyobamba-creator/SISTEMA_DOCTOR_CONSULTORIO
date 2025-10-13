@@ -5,6 +5,8 @@ import datetime
 import jwt
 from psycopg2.extras import RealDictCursor
 
+import utils.transport
+import utils.session
 JWT_SECRET = 'dental_clinic_secret_key_2024'
 
 def get_connection():
